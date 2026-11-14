@@ -1,0 +1,2 @@
+10 PRINT -A,-B;-3:IF A<-1 THEN X=-X ELSE X=-(Y)
+LIST

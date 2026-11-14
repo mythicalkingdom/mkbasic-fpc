@@ -1,0 +1,3 @@
+10 PRINT "x"
+20 CHAIN "y"
+RUN

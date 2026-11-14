@@ -1,0 +1,2 @@
+LOAD "prog"
+SAVE "copy"

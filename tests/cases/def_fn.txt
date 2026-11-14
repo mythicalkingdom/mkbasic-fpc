@@ -1,0 +1,5 @@
+10 DEF FNA(X)=X*2+1
+20 DEF FNB$(S$)=S$+"!"
+30 DEF FNC(Y)=FNA(Y)+1
+40 PRINT FNA(3);FNB$("hi");FNC(2)
+RUN

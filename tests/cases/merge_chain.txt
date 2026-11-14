@@ -1,0 +1,11 @@
+OPEN "O",#1,"m.bas": PRINT #1,"100 PRINT ""merged""": PRINT #1,"110 PRINT X": CLOSE
+OPEN "O",#1,"c.bas": PRINT #1,"10 PRINT ""chained"";A": PRINT #1,"20 END": CLOSE
+10 A=5: PRINT "main"
+20 MERGE "m"
+30 COMMON A
+40 CHAIN "c"
+RUN
+LIST
+MERGE "m.bas"
+LIST
+RUN 100

@@ -1,0 +1,8 @@
+10 PRINT "orig": X=5: Y=6
+20 IF X>1 THEN PRINT "big" ELSE PRINT "small"
+30 DATA a,"b c"
+40 READ A$,B$: PRINT A$;B$
+SAVE "mysave"
+NEW
+LOAD "mysave"
+RUN

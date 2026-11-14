@@ -1,0 +1,1 @@
+PRINT CDBL(.1);CSNG(1#/3#);CDBL(.1#)

@@ -1,0 +1,1 @@
+X#=2: PRINT SQR(X#);SQR(2)

@@ -1,0 +1,1 @@
+PRINT SIN(1);ATN(1)*4

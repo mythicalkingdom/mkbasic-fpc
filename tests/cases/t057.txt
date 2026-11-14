@@ -1,0 +1,1 @@
+PRINT LEFT$("abc",2);MID$("abc",2);STRING$(2,"x")

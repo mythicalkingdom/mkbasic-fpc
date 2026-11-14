@@ -1,0 +1,9 @@
+10 PRINT "a": STOP
+20 PRINT "b"
+30 END
+40 PRINT "never"
+RUN
+CONT
+CONT
+10 PRINT "x"
+CONT

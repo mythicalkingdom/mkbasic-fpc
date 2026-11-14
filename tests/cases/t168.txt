@@ -1,0 +1,2 @@
+OPEN "O",1,"d.txt": PRINT #1,"n"
+NEW

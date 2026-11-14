@@ -1,0 +1,1 @@
+A=5: PRINT -A^2;-A MOD 3

@@ -1,0 +1,11 @@
+10 OPEN "R",#1,"rec.dat",20
+20 FIELD #1,10 AS N$,5 AS A$,5 AS B$
+30 LSET N$="Alice": RSET A$=STR$(25): LSET B$=MKI$(300)+"xyz"
+40 PUT #1,1
+50 LSET N$="Bob": PUT #1,3
+60 GET #1,1: PRINT N$;"|";A$;"|";CVI(LEFT$(B$,2))
+70 GET #1,2: PRINT N$;"|"
+80 GET #1,3: PRINT N$;LOC(1);LOF(1)
+90 CLOSE
+100 PRINT CVS(MKS$(3.14));CVD(MKD$(2.71828))
+RUN

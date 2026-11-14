@@ -1,0 +1,12 @@
+10 PRINT "A":GOTO 10
+20 A$="x":FOR I=1 TO 10 STEP 2:NEXT
+30 IF A THEN 10 ELSE 20
+40 DATA 1,"two",three
+50 REM hello
+60 X = -1 : Y = 2 ^ -1 : PRINT (X)
+LIST
+LIST 20-30
+SAVE "T"
+NEW
+LOAD "T"
+LIST

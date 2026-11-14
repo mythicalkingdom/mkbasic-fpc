@@ -1,0 +1,7 @@
+PRINT USING "###.##";3.14159;-2.5
+PRINT USING "\   \";"abcdef"
+PRINT USING "!";"xyz"
+PRINT USING "$$###,.##";1234567.891
+PRINT USING "+###";5;-5
+PRINT USING "###";12345
+PRINT USING "#.###^^^^";12345.678

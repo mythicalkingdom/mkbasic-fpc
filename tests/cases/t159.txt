@@ -1,0 +1,4 @@
+10 PRINT "a": STOP
+20 PRINT "b"
+RUN
+CONT

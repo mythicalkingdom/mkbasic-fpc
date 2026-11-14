@@ -1,0 +1,4 @@
+10 OPEN "O",1,"u.txt": PRINT #1, USING "##.# ";3.14159;2.5
+20 PRINT #1,TAB(5);"t";SPC(2);"s"
+30 PRINT #1,"ab","c": CLOSE
+RUN

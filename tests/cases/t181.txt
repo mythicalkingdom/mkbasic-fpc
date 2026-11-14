@@ -1,0 +1,1 @@
+OPEN "SCRN:" FOR OUTPUT AS #1: PRINT #1,"to screen";5: WRITE #1,"w",2: CLOSE

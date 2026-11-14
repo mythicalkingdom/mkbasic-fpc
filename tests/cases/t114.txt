@@ -1,0 +1,1 @@
+A$=STR$(5): B=VAL("3")+2: PRINT A$;B

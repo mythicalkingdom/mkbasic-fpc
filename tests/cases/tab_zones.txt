@@ -1,0 +1,10 @@
+PRINT "a","b","c"
+PRINT "abcdefghijklmnopqrstu","x"
+PRINT TAB(5);"x";TAB(3);"y"
+PRINT 1;TAB(20);2
+PRINT "a";
+PRINT "b"
+PRINT ,"x"
+PRINT "x";;"y"
+PRINT 1 2 3
+PRINT "a" "b"

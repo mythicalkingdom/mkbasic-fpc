@@ -1,0 +1,1 @@
+PRINT MID$("hello",2,3);LEFT$("ab",1);SPC(2);"z"

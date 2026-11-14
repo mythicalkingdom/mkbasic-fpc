@@ -1,0 +1,8 @@
+A$="Hello, World"
+PRINT LEFT$(A$,5);"|";RIGHT$(A$,5);"|";MID$(A$,8,5);"|";MID$(A$,8)
+PRINT LEN(A$);ASC("A");CHR$(66);STR$(42);VAL("12.5abc")
+PRINT INSTR(A$,"World");INSTR(8,A$,"o");STRING$(3,"x");SPACE$(2);"|"
+PRINT HEX$(255);OCT$(8);HEX$(-1)
+B$="abc": MID$(B$,2,1)="Z": PRINT B$
+PRINT "a"+"b"
+PRINT "a"<"b";"b"<"a";"a"="a"

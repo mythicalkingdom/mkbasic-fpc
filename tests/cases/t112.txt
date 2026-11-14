@@ -1,0 +1,2 @@
+10 PRINT "x": A$=5
+RUN

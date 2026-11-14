@@ -1,0 +1,2 @@
+DIM B(3)
+PRINT B(4)

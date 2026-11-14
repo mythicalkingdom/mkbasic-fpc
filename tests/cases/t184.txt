@@ -1,0 +1,1 @@
+OPEN "KYBD:" FOR INPUT AS #1

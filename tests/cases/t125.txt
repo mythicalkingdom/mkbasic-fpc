@@ -1,0 +1,1 @@
+X=0: WHILE X<3: X=X+1: PRINT X;: WEND: PRINT "end"

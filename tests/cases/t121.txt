@@ -1,0 +1,4 @@
+10 N=N+1: PRINT N;
+20 IF N<3 THEN GOTO 10
+30 PRINT "done"
+RUN

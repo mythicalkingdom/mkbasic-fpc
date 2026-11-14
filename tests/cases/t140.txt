@@ -1,0 +1,3 @@
+OPTION BASE 1
+DIM A(3)
+A(3)=5: PRINT A(3)

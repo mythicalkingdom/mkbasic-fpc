@@ -1,0 +1,2 @@
+A$=STRING$(10,"x"): PRINT LEN(A$)
+B$=A$+"y"

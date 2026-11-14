@@ -1,0 +1,3 @@
+10 OPEN "I",1,"x": PRINT #1,"no"
+20 OPEN "O",2,"x"
+RUN

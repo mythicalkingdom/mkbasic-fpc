@@ -1,0 +1,5 @@
+10 GOTO 65529
+65529 PRINT "top"
+SAVE "big",B
+NEW
+LOAD "big"

@@ -1,0 +1,1 @@
+PRINT VAL("12abc");VAL("  3.5e2");VAL("abc");VAL("&HFF")

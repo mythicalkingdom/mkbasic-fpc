@@ -1,0 +1,1 @@
+PRINT CINT(2.5);CINT(-2.5);CINT(2.4)

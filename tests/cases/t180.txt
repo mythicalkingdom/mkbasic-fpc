@@ -1,0 +1,5 @@
+10 ON ERROR GOTO 100
+20 OPEN "missing.txt" FOR INPUT AS #1
+30 PRINT "opened": END
+100 PRINT "err";ERR;"at";ERL: RESUME NEXT
+RUN

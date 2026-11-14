@@ -1,0 +1,1 @@
+PRINT EXP(1);EXP(100);5

@@ -1,0 +1,1 @@
+A$="hello": LSET A$="AB": PRINT "[";A$;"]": RSET A$="xy": PRINT "[";A$;"]"

@@ -1,0 +1,1 @@
+DEF FNK(X)=X+1: PRINT FNK(FNK(FNK(1)))

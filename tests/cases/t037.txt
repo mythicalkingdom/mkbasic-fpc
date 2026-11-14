@@ -1,0 +1,1 @@
+DEF FNH#(X#)=X#*2: DEF FNG#(Y#)=FNH#(Y#)+1: PRINT FNG#(1#/3#)

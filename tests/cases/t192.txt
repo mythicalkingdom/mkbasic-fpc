@@ -1,0 +1,3 @@
+10 RUN "prog2"
+RENUM 100,10,10
+LIST

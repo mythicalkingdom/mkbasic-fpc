@@ -1,0 +1,2 @@
+OPEN "O",1,"ok.txt": PRINT #1,"fine": CLOSE
+OPEN "ok.txt" FOR INPUT AS #1: LINE INPUT #1,A$: PRINT A$

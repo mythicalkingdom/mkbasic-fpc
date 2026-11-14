@@ -1,0 +1,3 @@
+10 PRINT "a"
+20 PRINT "b"
+GOTO 20

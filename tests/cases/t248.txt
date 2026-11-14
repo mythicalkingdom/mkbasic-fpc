@@ -1,0 +1,5 @@
+10 PRINT "hi":GOTO 10
+SAVE "t"
+SAVE "b",B
+SAVE "a",A
+SAVE "p",P

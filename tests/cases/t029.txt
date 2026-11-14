@@ -1,0 +1,1 @@
+DEF FNB(X)=X/3: PRINT FNB(1);FNB(1#)

@@ -1,0 +1,3 @@
+10 A$=INKEY$: IF A$="" THEN 10
+20 PRINT "got ";A$;ASC(A$)
+RUN

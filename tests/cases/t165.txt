@@ -1,0 +1,2 @@
+10 OPEN "O",1,"a.txt": PRINT #1,"x"
+RUN

@@ -1,0 +1,1 @@
+PRINT LEN(MKI$(1));LEN(MKS$(1));LEN(MKD$(1));CVS(MKS$(3.5));CVD(MKD$(-2.25));CVI(MKI$(-2))

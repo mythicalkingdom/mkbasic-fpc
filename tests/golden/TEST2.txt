@@ -1,0 +1,6 @@
+10 A=300:B=40000:C=3.5:D#=1.5#:E=&HFF:F=&O17
+20 IF A=300 THEN PRINT "A" ELSE PRINT "B"
+30 REM comment
+40 PRINT "x":'remark
+50 DATA 1,"a:b",c
+60 READ G,H$,I$:PRINT TAB(5);LEFT$(H$,1)

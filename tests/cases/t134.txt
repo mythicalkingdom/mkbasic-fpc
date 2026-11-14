@@ -1,0 +1,4 @@
+10 DATA Hello World, a-b, "Q, T", 42, -3.5, &HFF, ,x
+20 DATA end:DATA 9
+30 READ A$,B$,C$,D,E,F,G$,H$,I$,J: PRINT A$;"|";B$;"|";C$;"|";D;E;F;"[";G$;"]";H$;I$;J
+RUN

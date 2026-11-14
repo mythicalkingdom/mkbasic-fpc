@@ -1,0 +1,2 @@
+PRINT "unterminated
+PRINT 6

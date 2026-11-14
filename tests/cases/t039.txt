@@ -1,0 +1,1 @@
+DIM X(3): X(1)=40: DEF FNP(X)=X*2+X(1): PRINT FNP(5)

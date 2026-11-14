@@ -1,0 +1,2 @@
+LOAD "TEST3.BAS"
+RUN 20

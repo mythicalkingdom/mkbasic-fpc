@@ -1,0 +1,3 @@
+10 PRINT "x"
+20 GOTO 99
+RUN

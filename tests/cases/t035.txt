@@ -1,0 +1,1 @@
+DIM A(5): A(3)=30: DEF FND(I)=A(I)*2: PRINT FND(3);FND(0)

@@ -1,0 +1,1 @@
+DEF FNM$(S$)=S$+"!": DEF FNN$(T$)=FNM$(T$)+FNM$("x"): PRINT FNN$("hi")

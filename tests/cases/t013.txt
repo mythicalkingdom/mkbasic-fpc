@@ -1,0 +1,1 @@
+DEFDBL A-Z: X=1: PRINT X/3

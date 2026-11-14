@@ -1,0 +1,3 @@
+LIST
+LOAD "P2"
+RUN 110

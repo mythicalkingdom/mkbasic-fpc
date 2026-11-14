@@ -1,0 +1,1 @@
+DEF FNA#(X#)=X#*2: PRINT FNA#(1/3);FNA#(.5#/3)

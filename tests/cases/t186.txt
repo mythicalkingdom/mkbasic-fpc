@@ -1,0 +1,4 @@
+SAVE "rt"
+NEW
+LOAD "rt"
+SAVE "rt2"

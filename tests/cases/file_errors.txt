@@ -1,0 +1,13 @@
+OPEN "I",#1,"nofile"
+PRINT #5,"x"
+OPEN "O",#1,"a": OPEN "O",#1,"b"
+CLOSE 1: INPUT #1,A
+LOAD "missing"
+KILL "nothing"
+NAME "a" AS "b"
+FILES "zzz*"
+OPEN "O",#20,"x"
+10 ON ERROR GOTO 50: OPEN "I",#1,"nofile": PRINT "no"
+20 END
+50 PRINT ERR;ERL: RESUME 20
+RUN

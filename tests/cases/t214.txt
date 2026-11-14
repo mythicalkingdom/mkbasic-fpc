@@ -1,0 +1,1 @@
+C$=STRING$(300,"x"): PRINT LEN(C$)

@@ -1,0 +1,1 @@
+PRINT LOG(2#);LOG(2);EXP(1#)

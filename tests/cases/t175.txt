@@ -1,0 +1,2 @@
+10 OPEN "nodata.txt" FOR INPUT AS #1
+RUN

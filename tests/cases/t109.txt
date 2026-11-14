@@ -1,0 +1,1 @@
+PRINT HEX$(255);OCT$(8);HEX$(-1)

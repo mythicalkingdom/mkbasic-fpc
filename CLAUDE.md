@@ -54,7 +54,7 @@ or by hand: `fpc -Mobjfpc -Fusrc -FUbuild -obuild/mkbasic src/mkbasic.lpr`.
 
 ## Deliberate differences from the JavaScript version
 
-- **`HOST$(command$)`** (own token `$FFA7`, like `INPUT$` and `QUIT`; `BasicKeywords.pas` has it by hand, the generator does not know it): a question to the program the interpreter is embedded in, answered by `TBasicTerm.HostCall(cmd, err)`; a non-empty `err` is a BASIC error "Illegal function call" with that text. The default terminal has no host, so `HOST$` is an error there. Added for mk's scripts (`../mk-fpc/MHOST-PLAN.md`); there is no JavaScript counterpart, so no differential case: it is tested from mk (`tests/hosttest.py`).
+- **`HOST$(command$)`** (the default `HostCall` asks `Hosts`, the registry of host commands of `../mkhostreg-fpc`: `Term.Hosts.Add('prefix', 'description', 'commands', @Handler)`; the unit is found with `-Fu../mkhostreg-fpc/src`, see the Makefile) (own token `$FFA7`, like `INPUT$` and `QUIT`; `BasicKeywords.pas` has it by hand, the generator does not know it): a question to the program the interpreter is embedded in, answered by `TBasicTerm.HostCall(cmd, err)`; a non-empty `err` is a BASIC error "Illegal function call" with that text. The default terminal has no host, so `HOST$` is an error there. Added for mk's scripts (`../mk-fpc/MHOST-PLAN.md`); there is no JavaScript counterpart, so no differential case: it is tested from mk (`tests/hosttest.py`).
 
 - Only the GW-BASIC tokenizer (`"words"` mode) is ported; the `prefix` (OSI style) tokenizer mode is not.
 - Arrays are stored densely and are limited to 20 million elements (`Out of memory`); the JavaScript version stores sparse arrays.

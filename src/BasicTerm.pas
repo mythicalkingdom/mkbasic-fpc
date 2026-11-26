@@ -12,15 +12,18 @@ unit BasicTerm;
 
 interface
 
-uses SysUtils;
+uses SysUtils, HostReg;
 
 type
   TBasicTerm = class
   protected
     FX, FY: Integer;       // cursor position tracked by Track (1 based)
     FWidth: Integer;
+    FHosts: THostRegistry;
+    function GetHosts: THostRegistry;
   public
     constructor Create; virtual;
+    destructor Destroy; override;
     { write text to the screen; must be overridden }
     procedure OutputString(const s: AnsiString); virtual; abstract;
     { read one line the user typed (without the end of line); blocks }
@@ -57,9 +60,12 @@ type
       after INPUT (a tty readline does this) }
     function EchoesInputNewline: Boolean; virtual;
 
-    { HOST$(command$): a question to the program the interpreter runs in; the answer is text.  err <> '' is a BASIC error
-      (Illegal function call).  The default has no host: HOST$ gives an error. }
+    { HOST$(command$): a question to the program the interpreter runs in; the answer is text.  err <> '' is a BASIC error with that text.
+      The default asks the registry of host commands (HostReg: Hosts.Add('prefix', ...) adds commands of the embedding program or of a unit it
+      uses); with none added the call is an error (Illegal function call).  An embedder with its own idea overrides it. }
     function HostCall(const cmd: AnsiString; out err: AnsiString): AnsiString; virtual;
+    { the registry of host commands of this terminal (made when first used) }
+    property Hosts: THostRegistry read GetHosts;
   end;
 
 implementation
@@ -175,10 +181,27 @@ begin
   Result := False;
 end;
 
+destructor TBasicTerm.Destroy;
+begin
+  FHosts.Free;
+  inherited Destroy;
+end;
+
+function TBasicTerm.GetHosts: THostRegistry;
+begin
+  if FHosts = nil then FHosts := THostRegistry.Create;
+  Result := FHosts;
+end;
+
 function TBasicTerm.HostCall(const cmd: AnsiString; out err: AnsiString): AnsiString;
 begin
-  Result := '';
-  err := 'Illegal function call';
+  if FHosts <> nil then
+    Result := FHosts.Call(cmd, err)
+  else
+  begin
+    Result := '';
+    err := 'Illegal function call';
+  end;
 end;
 
 end.

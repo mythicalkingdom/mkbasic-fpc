@@ -12,7 +12,7 @@ type
   end;
 
 const
-  KeywordCount = 183;
+  KeywordCount = 184;
   Keywords: array[0..KeywordCount - 1] of TKeyword = (
     (token: 129; cmd: 'END'),
     (token: 130; cmd: 'FOR'),
@@ -196,6 +196,7 @@ const
     (token: 65444; cmd: 'LOC'),
     (token: 65445; cmd: 'LOF'),
     (token: 65446; cmd: 'INPUT$'),
+    (token: 65447; cmd: 'HOST$'),
     (token: 65530; cmd: 'QUIT')
   );
 

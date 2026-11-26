@@ -226,7 +226,7 @@ function IsTokenFunction(t: Integer): Boolean;
 begin
   case t of
     206, 210, 214, 216,
-    $FF81..$FF8F, $FF91, $FF98, $FF9B..$FF9F, $FFA3..$FFA6,
+    $FF81..$FF8F, $FF91, $FF98, $FF9B..$FF9F, $FFA3..$FFA7,
     $FD81..$FD86,
     $FF92..$FF96, $FF99, $FF9A: Result := True;
   else

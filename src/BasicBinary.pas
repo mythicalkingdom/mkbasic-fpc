@@ -44,6 +44,7 @@ const
 
   { tokens of this interpreter that GW-BASIC does not have (our own numbering) }
   OWN_INPUTS = $FFA6;
+  OWN_HOST = $FFA7;
   OWN_QUIT = $FFFA;
 
 function IsBinaryProgram(const data: AnsiString): Boolean;
@@ -162,7 +163,7 @@ var
     k: Integer;
   begin
     Result := '';
-    if (code = OWN_INPUTS) or (code = OWN_QUIT) then
+    if (code = OWN_INPUTS) or (code = OWN_HOST) or (code = OWN_QUIT) then
       Exit;
     if code = $CE then
       Exit('TAB(');
@@ -394,7 +395,7 @@ begin
   k := KeywordByName(kw);
   if k < 0 then
     Exit;
-  if (Keywords[k].token = OWN_INPUTS) or (Keywords[k].token = OWN_QUIT) then
+  if (Keywords[k].token = OWN_INPUTS) or (Keywords[k].token = OWN_HOST) or (Keywords[k].token = OWN_QUIT) then
     Exit;
   Result := Keywords[k].token;
 end;

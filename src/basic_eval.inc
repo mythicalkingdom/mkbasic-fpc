@@ -403,6 +403,7 @@ var
   rt: Char;
   dummy: Double;
   a2y, a2mo, a2d, a2h, a2mi, a2s, a2ms, a2x: Integer;
+  hostErr, hostRes: AnsiString;
 
   procedure Push(const v: TValue);
   begin
@@ -1053,6 +1054,26 @@ begin
         if FPrinter <> nil then Push(NumV(FPrinter.Col + 1)) else Push(NumV(1));
       222: Push(StrV(ReadKey(False)));              // INKEY$
       $FFA6: Push(StrV(InputDollar(args)));         // INPUT$(n [, #file])
+      $FFA7:    // HOST$(command$): a question to the program the interpreter runs in (the BBS); the answer is text
+        begin
+          if (Length(args) <> 1) or (not ArgStr(0)) then
+          begin
+            ReportError('Type mismatch', 13);
+            Push(StrV(''));
+          end
+          else
+          begin
+            hostErr := '';
+            hostRes := FTerm.HostCall(args[0].S, hostErr);
+            if hostErr <> '' then
+            begin
+              ReportError(hostErr, 5);
+              Push(StrV(''));
+            end
+            else
+              Push(StrV(hostRes));
+          end;
+        end;
       $FFA3, $FFA4, $FFA5: Push(NumV(FileFunction(t, args)));   // EOF LOC LOF
       $FD81, $FD82, $FD83, $FD84, $FD85, $FD86:
         Push(BinaryConvert(t, args));               // MKI$ MKS$ MKD$ CVI CVS CVD

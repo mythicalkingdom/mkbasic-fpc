@@ -56,6 +56,10 @@ type
     { the terminal shows the end of a typed line itself, so the interpreter must not print CR LF
       after INPUT (a tty readline does this) }
     function EchoesInputNewline: Boolean; virtual;
+
+    { HOST$(command$): a question to the program the interpreter runs in; the answer is text.  err <> '' is a BASIC error
+      (Illegal function call).  The default has no host: HOST$ gives an error. }
+    function HostCall(const cmd: AnsiString; out err: AnsiString): AnsiString; virtual;
   end;
 
 implementation
@@ -169,6 +173,12 @@ end;
 function TBasicTerm.EchoesInputNewline: Boolean;
 begin
   Result := False;
+end;
+
+function TBasicTerm.HostCall(const cmd: AnsiString; out err: AnsiString): AnsiString;
+begin
+  Result := '';
+  err := 'Illegal function call';
 end;
 
 end.

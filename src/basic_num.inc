@@ -141,7 +141,7 @@ begin
         Continue;
       end;
       case t of
-        $FF81, $FF82, $FF83, $FF93, $FF96, $FF99, $FF9A, 214, $FF98, $FFA6, $FD84, $FD85, $FD86, 210:
+        $FF81, $FF82, $FF83, $FF93, $FF96, $FF99, $FF9A, 214, $FF98, $FFA6, $FFA7, $FD84, $FD85, $FD86, 210:
           rt := 't';
         $FF92, $FF95, 216, $FF9C, $FFA3, $FFA4, $FFA5, $FF91, $FF9B, $FD81, $FF84, $FF8F:
           rt := 'i';

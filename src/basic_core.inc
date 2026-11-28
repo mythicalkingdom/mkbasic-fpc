@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_core.inc - errors, limits, clock, output, small helpers.  Part of unit Basic. }
 
 function OctStr(v: Int64): AnsiString;

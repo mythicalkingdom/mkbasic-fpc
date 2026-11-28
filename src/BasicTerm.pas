@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicTerm;
 { The terminal the interpreter talks to.  Port of the "Terminal abstraction" of Basic.js.
 

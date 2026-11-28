@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_lex.inc - tokenizer and parser.  Part of unit Basic. }
 
 function CharAt(const s: AnsiString; i: Integer): Char;   // i is 0 based; #0 beyond the end

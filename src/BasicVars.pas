@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicVars;
 { Variable storage: one table per type (string, integer, single, double).  A table entry holds a
   scalar value, an array and a DEF FN function under the same name, like the JavaScript objects

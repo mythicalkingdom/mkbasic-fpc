@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicTypes;
 { Tokens, values and small helpers shared by the interpreter.  Port of the top of Basic.js.
   Numeric token ids are GW-BASIC's own and must not be renumbered (see CLAUDE.md). }

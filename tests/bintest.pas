@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 program bintest;
 {$mode objfpc}{$H+}
 uses SysUtils, Classes, BasicNum, BasicKeywords, BasicBinary;

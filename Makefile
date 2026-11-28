@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 FPC = fpc -Mobjfpc -Fusrc -Fu../mkhostreg-fpc/src -FUbuild
 .PHONY: all test clean
 all: build/mkbasic build/numtest build/bintest build/hosttest

@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 program hosttest;
 { HOST$ through the registry of host commands (HostReg) }
 {$mode objfpc}{$H+}

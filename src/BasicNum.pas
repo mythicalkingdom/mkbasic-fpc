@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicNum;
 { Number helpers shared by the interpreter: GW-BASIC style number formatting,
   single precision rounding, Microsoft Binary Format packing (MKI$/MKS$/MKD$, CVI/CVS/CVD).

@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicBinary;
 { Reads and writes GW-BASIC's tokenized ("binary") program files.  Port of basicBinary.js.
 

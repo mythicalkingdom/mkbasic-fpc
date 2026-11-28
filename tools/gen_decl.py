@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Collects the method signatures of the .inc files into src/basic_decl.inc, which Basic.pas includes
 # inside the class declaration.  Run it after adding or changing a method signature.
 import re, glob, os

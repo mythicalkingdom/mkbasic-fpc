@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_file.inc - file, printer and keyboard statements.  Part of unit Basic.
   All file access goes through the TBasicFiles adapter (see BasicFiles.pas). }
 

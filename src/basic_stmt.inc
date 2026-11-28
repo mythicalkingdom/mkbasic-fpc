@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_stmt.inc - statement execution.  Part of unit Basic. }
 
 { ---------------------------------------------------------------- helpers }

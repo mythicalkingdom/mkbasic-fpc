@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicMath;
 { The C library's math functions.  JavaScript's Math functions and the C library agree to the last
   bit much more often than Free Pascal's x87 based ones, and BASIC prints 16 digits for doubles. }

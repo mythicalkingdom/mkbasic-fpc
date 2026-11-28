@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 program numtest;
 {$mode objfpc}{$H+}
 uses SysUtils, Classes, Math, BasicNum;

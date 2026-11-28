@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicFiles;
 { File system adapters for the interpreter.  Port of basicFiles.js.
 

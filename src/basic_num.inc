@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_num.inc - static types of expressions, arithmetic, VAL.  Part of unit Basic. }
 
 { ---- static types: i integer, s single, d double, t string (o separator / TAB) ---- }

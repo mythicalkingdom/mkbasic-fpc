@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Differential test: every tests/cases/NAME.txt (lines typed into the interpreter) and optional
 # NAME.in (answers to INPUT) is run through the JavaScript interpreter and through mkbasic; the
 # output and the files left behind must be identical.   tools/difftest.sh [name ...]

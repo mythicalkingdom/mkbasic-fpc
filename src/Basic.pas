@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit Basic;
 { A BASIC interpreter modeled on GW-BASIC.  Free Pascal port of Basic.js (see CLAUDE.md).
 

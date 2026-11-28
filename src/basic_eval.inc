@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_eval.inc - expression evaluator, variables, user functions.  Part of unit Basic. }
 
 { keep only the numbers and strings of an expression result (drop separators and TAB) }

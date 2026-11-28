@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 { basic_run.inc - the program store, the run loop, control flow, LIST, RENUM.  Part of unit Basic. }
 
 { ---------------------------------------------------------------- the program }

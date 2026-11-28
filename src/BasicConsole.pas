@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit BasicConsole;
 { A terminal on the process's stdin / stdout, for the command line interpreter and for tests. }
 
